@@ -1,0 +1,37 @@
+
+AI Assistant for Package Damage Triage
+
+In logistics hubs and last-mile delivery, images of damaged packages are collected during handling or customer returns. These photos are reviewed manually to decide whether the package should be:
+
+Sent back to sender
+
+Repackaged and shipped
+
+Scrapped or held for review
+
+Your task is to build an AI assistant that helps automate the triage of damaged package photos and provides explanations and potentially recommendations. 
+
+Goal:
+Build a system (agent) that can:
+
+Analyze shipment images to classify package images into categories: minor damage, severe damage, no damage.
+
+For each image, produce a brief text explanation and potential recommendation like:
+
+“The box is crushed from the side, which may compromise contents. Recommend holding for repackaging.”
+
+Given an image + user query like “Can this package be shipped?”, the system selects proper tools and provide a response. It would be nice if we can have a UI to present the results.
+
+Constraints:
+
+You have only images: no labels, no metadata.
+
+You may use any AI approach:
+
+Vision LLMs 
+
+Classical computer vision techniques
+
+Or a hybrid approach
+
+Key Point: The challenge is not to train a perfect model, it’s to build a reasoning and orchestration workflow that makes sense given the data.

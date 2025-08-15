@@ -1,0 +1,251 @@
+{
+  "fragile": {
+    "marking_text": "FRAGILE",
+    "category": "fragile",
+    "definition": "Package contains breakable items requiring careful handling",
+    "importance": "high",
+    "recommendations": [
+      "Handle with extreme care",
+      "Use additional padding",
+      "Avoid stacking heavy items on top"
+    ],
+    "common_variations": [
+      "fragile",
+      "breakable",
+      "handle with care",
+      "delicate"
+    ],
+    "created_at": "2025-08-14T21:48:50.459257",
+    "validated": true
+  },
+  "this_side_up": {
+    "marking_text": "THIS SIDE UP",
+    "category": "orientation",
+    "definition": "Package must be kept in specified orientation during transport",
+    "importance": "high",
+    "recommendations": [
+      "Maintain proper orientation",
+      "Do not flip or rotate",
+      "Stack accordingly"
+    ],
+    "common_variations": [
+      "this way up",
+      "top",
+      "up",
+      "keep upright"
+    ],
+    "created_at": "2025-08-14T21:48:50.459327",
+    "validated": true
+  },
+  "glass": {
+    "marking_text": "GLASS",
+    "category": "fragile",
+    "definition": "Package contains glass items requiring special handling",
+    "importance": "critical",
+    "recommendations": [
+      "Extra cushioning required",
+      "No rough handling",
+      "Priority fragile handling"
+    ],
+    "common_variations": [
+      "glass",
+      "glassware",
+      "mirror",
+      "crystal"
+    ],
+    "created_at": "2025-08-14T21:48:50.459337",
+    "validated": true
+  },
+  "hazardous_material": {
+    "marking_text": "HAZARDOUS MATERIAL",
+    "category": "hazmat",
+    "definition": "Package contains hazardous substances requiring special handling protocols",
+    "importance": "critical",
+    "recommendations": [
+      "Follow hazmat procedures",
+      "Special vehicle required",
+      "Trained handler only"
+    ],
+    "common_variations": [
+      "hazmat",
+      "dangerous goods",
+      "hazardous",
+      "toxic",
+      "flammable"
+    ],
+    "created_at": "2025-08-14T21:48:50.459343",
+    "validated": true
+  },
+  "flammable": {
+    "marking_text": "FLAMMABLE",
+    "category": "hazmat",
+    "definition": "Contents are flammable and pose fire risk",
+    "importance": "critical",
+    "recommendations": [
+      "Keep away from heat sources",
+      "No smoking zone",
+      "Proper ventilation"
+    ],
+    "common_variations": [
+      "flammable",
+      "inflammable",
+      "combustible",
+      "fire hazard"
+    ],
+    "created_at": "2025-08-14T21:48:50.459348",
+    "validated": true
+  },
+  "priority": {
+    "marking_text": "PRIORITY",
+    "category": "shipping",
+    "definition": "High-priority shipment requiring expedited handling",
+    "importance": "medium",
+    "recommendations": [
+      "Process first",
+      "Faster delivery required",
+      "Track closely"
+    ],
+    "common_variations": [
+      "priority",
+      "rush",
+      "urgent",
+      "express",
+      "expedite"
+    ],
+    "created_at": "2025-08-14T21:48:50.459353",
+    "validated": true
+  },
+  "overnight": {
+    "marking_text": "OVERNIGHT",
+    "category": "shipping",
+    "definition": "Package requires next-day delivery",
+    "importance": "high",
+    "recommendations": [
+      "Next-day delivery mandatory",
+      "Priority processing",
+      "Time-sensitive"
+    ],
+    "common_variations": [
+      "overnight",
+      "next day",
+      "1-day",
+      "express overnight"
+    ],
+    "created_at": "2025-08-14T21:48:50.459358",
+    "validated": true
+  },
+  "keep_dry": {
+    "marking_text": "KEEP DRY",
+    "category": "handling",
+    "definition": "Package contents are moisture-sensitive",
+    "importance": "high",
+    "recommendations": [
+      "Protect from moisture",
+      "Dry storage required",
+      "Waterproof handling"
+    ],
+    "common_variations": [
+      "keep dry",
+      "moisture sensitive",
+      "do not wet",
+      "protect from rain"
+    ],
+    "created_at": "2025-08-14T21:48:50.459362",
+    "validated": true
+  },
+  "perishable": {
+    "marking_text": "PERISHABLE",
+    "category": "handling",
+    "definition": "Contents have limited shelf life and may spoil",
+    "importance": "high",
+    "recommendations": [
+      "Temperature control",
+      "Fast processing",
+      "Check expiration"
+    ],
+    "common_variations": [
+      "perishable",
+      "expires",
+      "refrigerate",
+      "fresh",
+      "food"
+    ],
+    "created_at": "2025-08-14T21:48:50.459367",
+    "validated": true
+  },
+  "signature_required": {
+    "marking_text": "SIGNATURE REQUIRED",
+    "category": "shipping",
+    "definition": "Delivery requires recipient signature confirmation",
+    "importance": "medium",
+    "recommendations": [
+      "Obtain signature",
+      "ID verification",
+      "No safe drop"
+    ],
+    "common_variations": [
+      "signature required",
+      "adult signature",
+      "delivery confirmation"
+    ],
+    "created_at": "2025-08-14T21:48:50.459371",
+    "validated": true
+  },
+  "electronics": {
+    "marking_text": "ELECTRONICS",
+    "category": "content",
+    "definition": "Package contains electronic devices",
+    "importance": "medium",
+    "recommendations": [
+      "Handle with care",
+      "Avoid magnetic fields",
+      "Temperature control"
+    ],
+    "common_variations": [
+      "electronics",
+      "electronic device",
+      "computer",
+      "phone"
+    ],
+    "created_at": "2025-08-14T21:48:50.459376",
+    "validated": true
+  },
+  "books": {
+    "marking_text": "BOOKS",
+    "category": "content",
+    "definition": "Package contains books or printed materials",
+    "importance": "low",
+    "recommendations": [
+      "Standard handling",
+      "Keep dry",
+      "Moderate weight"
+    ],
+    "common_variations": [
+      "books",
+      "printed matter",
+      "documents",
+      "media mail"
+    ],
+    "created_at": "2025-08-14T21:48:50.459380",
+    "validated": true
+  },
+  "liquid": {
+    "marking_text": "LIQUID",
+    "category": "content",
+    "definition": "Package contains liquid contents",
+    "importance": "high",
+    "recommendations": [
+      "Keep upright",
+      "Leak-proof packaging",
+      "Careful handling"
+    ],
+    "common_variations": [
+      "liquid",
+      "fluid",
+      "beverage",
+      "contains liquid"
+    ],
+    "created_at": "2025-08-14T21:48:50.459385",
+    "validated": true
+  }
+}

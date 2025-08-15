@@ -1,0 +1,30 @@
+# Package Damage Triage System Dependencies
+# Alternative to pyproject.toml for pip-based installations
+
+# Core ML/AI libraries
+anthropic>=0.64.0
+torch>=2.1.0
+transformers>=4.35.0
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Data processing
+pandas>=2.1.0
+numpy>=1.24.0
+pydantic>=2.4.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Web interface
+streamlit>=1.28.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Development (optional)
+pytest>=7.4.0
+black>=23.9.0
+ruff>=0.1.0
+jupyter>=1.0.0

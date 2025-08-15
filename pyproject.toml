@@ -1,0 +1,39 @@
+[tool.poetry]
+name = "package-damage-triage"
+version = "0.1.0"
+description = "AI-powered package damage triage system using multi-stage analysis pipeline"
+authors = ["Package Triage Team"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.9.7 || >3.9.7,<4.0"
+streamlit = "^1.28.0"
+anthropic = "^0.64.0"
+opencv-python = "^4.8.0"
+pillow = "^10.0.0"
+pandas = "^2.1.0"
+numpy = "^1.24.0"
+pydantic = "^2.4.0"
+torch = "^2.1.0"
+transformers = "^4.35.0"
+python-dotenv = "^1.0.0"
+pytesseract = "^0.3.10"
+requests = "^2.32.4"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+black = "^23.9.0"
+ruff = "^0.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.black]
+line-length = 100
+target-version = ["py39"]
